@@ -59,6 +59,8 @@ The manuscript and Markdown exposition include optimal equal-length path counts,
 
 The product-transfer module in [Consequences/ProductTransfer.lean](ErdePaths/Consequences/ProductTransfer.lean) fully formalizes the graph-transfer existence statements, including simplicity and exact edge ownership. The optimization module in [Consequences/Optimization.lean](ErdePaths/Consequences/Optimization.lean) checks the supporting arithmetic, capacity bounds, and local incidence implications. Global counting arguments, the minimum over all equal-length decompositions, and global omitted-block counts remain prose. These supplementary boundaries do not affect the complete core theorem. Both consequence modules are included in `lake build`. Their declaration namespaces are `ErdePaths.Consequences.ProductTransfer` and `ErdePaths.Consequences.Optimization`, respectively.
 
-## License
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
 
 Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
